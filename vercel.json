@@ -1,0 +1,13 @@
+{
+  "rewrites": [
+    {
+      "source": "/portfolio/:path*",
+      "destination": "/portfolio/index.html"
+    },
+    {
+      "source": "/portfolio",
+      "destination": "/portfolio/index.html"
+    }
+  ]
+}
+
